@@ -25,7 +25,9 @@ Always the newest version:
 | **Windows 10/11** | [Drive-Mapper-Windows-Setup.exe](https://github.com/HybridRCG/DriveMapper/releases/latest/download/Drive-Mapper-Windows-Setup.exe) |
 | **Mac** (Apple silicon and Intel) | [Drive-Mapper-Mac.dmg](https://github.com/HybridRCG/DriveMapper/releases/latest/download/Drive-Mapper-Mac.dmg) |
 
-Installed copies update themselves. Older versions and change notes are under [Releases](https://github.com/HybridRCG/DriveMapper/releases).
+Installed copies update themselves. Older versions and change notes are under [Releases](https://github.com/HybridRCG/DriveMapper/releases). One download works on every Mac; links to the older Apple silicon / Intel downloads still work and give the same file.
+
+To check a download is the real file, compare its SHA-256 fingerprint with the one listed in the release notes (also in `SHA256SUMS.txt`): on a Mac `shasum -a 256 ~/Downloads/Drive-Mapper-Mac.dmg`, on Windows in PowerShell `Get-FileHash $HOME\Downloads\Drive-Mapper-Windows-Setup.exe`.
 
 ## What it does
 
