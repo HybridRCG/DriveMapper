@@ -24,6 +24,9 @@ Always the newest version:
 |---|---|
 | **Windows 10/11** | [Drive-Mapper-Windows-Setup.exe](https://github.com/HybridRCG/DriveMapper/releases/latest/download/Drive-Mapper-Windows-Setup.exe) |
 | **Mac** (Apple silicon and Intel) | [Drive-Mapper-Mac.dmg](https://github.com/HybridRCG/DriveMapper/releases/latest/download/Drive-Mapper-Mac.dmg) |
+| **Linux** (Ubuntu, Zorin, Mint, Debian) *(new)* | [Drive-Mapper-Linux.deb](https://github.com/HybridRCG/DriveMapper/releases/latest/download/Drive-Mapper-Linux.deb) · any other Linux: [Drive-Mapper-Linux.AppImage](https://github.com/HybridRCG/DriveMapper/releases/latest/download/Drive-Mapper-Linux.AppImage) |
+
+Linux: install the .deb with `sudo apt install ./Drive-Mapper-Linux.deb` (it brings in `gvfs-backends` and `gvfs-fuse`). Drives appear in the Files sidebar and under `~/Drive Mapper`.
 
 Installed copies update themselves. Older versions and change notes are under [Releases](https://github.com/HybridRCG/DriveMapper/releases). One download works on every Mac; links to the older Apple silicon / Intel downloads still work and give the same file.
 
